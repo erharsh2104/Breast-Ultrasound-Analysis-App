@@ -1,0 +1,161 @@
+{
+  "react_icons": [
+    {
+      "brand": "PyTorch",
+      "export_name": "SiPytorch",
+      "usage": "tech_badge",
+      "reason": "Official PyTorch icon for machine learning context"
+    },
+    {
+      "brand": "React",
+      "export_name": "SiReact",
+      "usage": "tech_badge",
+      "reason": "Standard React framework icon"
+    },
+    {
+      "brand": "Tailwind CSS",
+      "export_name": "SiTailwindcss",
+      "usage": "tech_badge",
+      "reason": "Official Tailwind CSS icon"
+    },
+    {
+      "brand": "Python",
+      "export_name": "SiPython",
+      "usage": "tech_badge",
+      "reason": "Primary language icon"
+    },
+    {
+      "brand": "SciKit-Learn",
+      "export_name": "SiScikitlearn",
+      "usage": "tech_badge",
+      "reason": "Icon for the core analysis library"
+    },
+    {
+      "brand": "Pandas",
+      "export_name": "SiPandas",
+      "usage": "tech_badge",
+      "reason": "Icon for data processing library"
+    }
+  ],
+  "downloaded_assets": [
+    {
+      "id": "hero-doctor-ultrasound",
+      "kind": "photo",
+      "filename": "hero-doctor-ultrasound-1.jpg",
+      "title": "Medical Professional with Ultrasound",
+      "description": "A medical professional performing an ultrasound scan, ideal for a healthcare hero section.",
+      "visual_description": "Close-up/Medium shot of a doctor in a white lab coat holding an ultrasound probe against a patient. Soft warm lighting, professional clinical atmosphere, clean white background.",
+      "color_notes": "Dominant white and cream tones with soft skin tones and grey accents. Clean and bright.",
+      "mood": "professional, caring, clinical",
+      "placement": "hero",
+      "alternative_placements": ["about_section"],
+      "recommended": true,
+      "alt_text": "Doctor conducting a diagnostic ultrasound scan",
+      "dimensions": "940x627",
+      "source_page_url": "https://www.pexels.com/photo/doctor-over-patient-lying-down-16204310/",
+      "provider": "Pexels",
+      "photographer": "Paloma Gil",
+      "avg_color": "#CBB8A9",
+      "verified_via": "read_image",
+      "why_it_was_chosen": "Perfectly matches the request for a medical professional with ultrasound. High quality and professional."
+    },
+    {
+      "id": "hero-diagnostic-setup",
+      "kind": "photo",
+      "filename": "hero-diagnostic-setup-2.jpg",
+      "title": "Modern Ultrasound Diagnostic Setup",
+      "description": "High-tech ultrasound machine in a modern clinic.",
+      "visual_description": "A high-end diagnostic ultrasound station with a large monitor and touch interface. Minimalist blue-grey wall background.",
+      "color_notes": "Cool greys, blacks, and soft blues. Very clean and professional.",
+      "mood": "high-tech, clean, diagnostic",
+      "placement": "hero",
+      "alternative_placements": ["background"],
+      "recommended": false,
+      "alt_text": "Modern ultrasound machine in a medical clinic",
+      "dimensions": "940x627",
+      "source_page_url": "https://www.pexels.com/photo/ultrasound-machine-7108402/",
+      "provider": "Pexels",
+      "photographer": "Pavel Danilyuk",
+      "avg_color": "#858A8E",
+      "verified_via": "read_image",
+      "why_it_was_chosen": "Strong alternative for a tech-focused hero section."
+    },
+    {
+      "id": "card-ultrasound-probe",
+      "kind": "photo",
+      "filename": "card-ultrasound-probe-2.jpg",
+      "title": "Ultrasound Probe Detail",
+      "description": "Close-up of a medical ultrasound probe in its holder.",
+      "visual_description": "Extreme close-up of a white and teal ultrasound probe. Shallow depth of field with a clean medical interface in the blurred background.",
+      "color_notes": "Bright whites and teals. Matches the requested teal/blue medical theme perfectly.",
+      "mood": "precise, clean, medical",
+      "placement": "card_media",
+      "alternative_placements": ["feature_icon"],
+      "recommended": true,
+      "alt_text": "Close-up of a modern ultrasound diagnostic probe",
+      "dimensions": "940x627",
+      "source_page_url": "https://www.pexels.com/photo/technology-computer-health-monitor-7089618/",
+      "provider": "Pexels",
+      "photographer": "MART PRODUCTION",
+      "avg_color": "#A9A9A5",
+      "verified_via": "read_image",
+      "why_it_was_chosen": "Perfect for a category or feature card. Very crisp and clean."
+    },
+    {
+      "id": "card-ultrasound-interface",
+      "kind": "photo",
+      "filename": "card-ultrasound-interface-1.jpg",
+      "title": "Ultrasound Machine Controls",
+      "description": "Detail view of buttons and controls on a diagnostic machine.",
+      "visual_description": "Vertical shot of an ultrasound machine interface with illuminated buttons and a screen corner.",
+      "color_notes": "High-key whites and light greys with soft green/yellow light accents from buttons.",
+      "mood": "technical, professional",
+      "placement": "card_media",
+      "alternative_placements": ["sidebar"],
+      "recommended": false,
+      "alt_text": "Close-up of ultrasound machine control panel",
+      "dimensions": "433x650",
+      "source_page_url": "https://www.pexels.com/photo/technology-computer-keys-health-7089036/",
+      "provider": "Pexels",
+      "photographer": "MART PRODUCTION",
+      "avg_color": "#B6B7B4",
+      "verified_via": "read_image",
+      "why_it_was_chosen": "Good secondary detail shot for UI components."
+    },
+    {
+      "id": "bg-medical-teal-gradient",
+      "kind": "photo",
+      "filename": "bg-medical-gradient-1.jpg",
+      "title": "Soft Medical Teal Gradient",
+      "description": "Soothing teal and light blue gradient background.",
+      "visual_description": "Smooth, bright gradient transitioning from soft cyan/teal to off-white. Minimalist and atmospheric.",
+      "color_notes": "Teal (#CEF6F5), light blue, and white. Very bright and sterile-clean.",
+      "mood": "soothing, sterile, modern",
+      "placement": "background",
+      "alternative_placements": ["hero_background", "section_divider"],
+      "recommended": true,
+      "alt_text": "Abstract teal medical gradient background",
+      "dimensions": "940x627",
+      "source_page_url": "https://www.pexels.com/photo/teal-gradient-background-7130558/",
+      "provider": "Pexels",
+      "photographer": "Codioful",
+      "avg_color": "#CEF6F5",
+      "verified_via": "read_image",
+      "why_it_was_chosen": "Perfect match for the requested 'soft abstract medical-themed gradient'."
+    }
+  ],
+  "missing_assets": [],
+  "css_textures": [
+    {
+      "class_name": "bg-mesh",
+      "placement": "app_background",
+      "description": "Soft radial gradients for a professional medical dashboard feel"
+    }
+  ],
+  "usage_notes": [
+    "Use 'hero-doctor-ultrasound' for the main landing hero.",
+    "Use 'card-ultrasound-probe' for diagnostic or analysis service cards.",
+    "The teal gradient background is optimized for overlaying clean typography.",
+    "Technology icons are available as SVGs in the assets folder or via react-icons/si."
+  ]
+}
